@@ -1,5 +1,9 @@
 [
   [
+    "2026-12-30",
+    "New documentations: <a href=\"/grafana/\">Grafana</a>, <a href=\"/loki/\">Loki</a>, <a href=\"/tempo/\">Tempo</a>, <a href=\"/mimir/\">Mimir</a>, <a href=\"/alloy/\">Alloy</a>"
+  ],
+  [
     "2026-12-27",
     "New documentation: <a href=\"/flutter/\">Flutter</a>"
   ],

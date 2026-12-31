@@ -1,0 +1,28 @@
+@use 'global/classes';
+
+._grafana {
+  h2 { @extend %block-heading; }
+  h3 { @extend %block-label, %label-blue; }
+  h4 { @extend %block-label; }
+
+  ._note {
+    @extend %note;
+  }
+
+  ._note-orange {
+    @extend %note-orange;
+  }
+
+  strong { font-weight: var(--bolderFontWeight); }
+
+  p > code, li > code, td > code { @extend %label; }
+
+  table {
+    margin: 1em 0;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
