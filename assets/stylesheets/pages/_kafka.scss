@@ -1,0 +1,43 @@
+@use 'pages/simple';
+
+._kafka {
+  @extend %simple;
+
+  .lead {
+    font-size: 1.1em;
+    color: var(--textColorLight);
+    margin-bottom: 1em;
+  }
+
+  .section-index .entry {
+    margin-bottom: 1em;
+
+    h5 {
+      margin-bottom: .25em;
+    }
+
+    p {
+      margin-top: 0;
+    }
+  }
+
+  ul.config-list {
+    list-style: none;
+    padding-left: 0;
+
+    > li {
+      margin-bottom: 1.25em;
+      padding-bottom: .75em;
+      border-bottom: 1px solid var(--contentBorder);
+
+      > h4 {
+        font-family: var(--monoFont);
+        margin-bottom: .35em;
+      }
+
+      table {
+        margin-top: .5em;
+      }
+    }
+  }
+}
