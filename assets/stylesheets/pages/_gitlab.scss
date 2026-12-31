@@ -1,0 +1,46 @@
+@use 'pages/simple';
+
+._gitlab {
+  @extend %simple;
+
+  .availability {
+    @extend %note;
+    margin: 0 0 1em;
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    li + li {
+      margin-top: 0.2em;
+    }
+  }
+
+  .alert {
+    @extend %note;
+    margin: 1em 0;
+
+    > :first-child { margin-top: 0; }
+    > :last-child { margin-bottom: 0; }
+  }
+
+  .alert-type-warning,
+  .alert-type-caution {
+    @extend %note-red;
+  }
+
+  .alert-type-flag,
+  .alert-type-disclaimer {
+    @extend %note-orange;
+  }
+
+  .table-container {
+    overflow-x: auto;
+  }
+
+  table.docs-table {
+    width: 100%;
+  }
+}
