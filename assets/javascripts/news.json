@@ -1,5 +1,9 @@
 [
   [
+    "2026-12-30",
+    "New documentations: <a href=\"/gitlab_ci/\">GitLab CI/CD</a>, <a href=\"/gitlab_cli/\">GitLab CLI</a>"
+  ],
+  [
     "2026-12-27",
     "New documentation: <a href=\"/flutter/\">Flutter</a>"
   ],
