@@ -1,0 +1,28 @@
+@use 'global/classes';
+
+._exposed {
+  h2 { @extend %block-heading; }
+  h3 { @extend %block-label, %label-blue; }
+  code { @extend %label; }
+  pre > code {
+    padding: 0;
+    background: none;
+    border: 0;
+  }
+
+  .micro-format { @extend %note, %note-gray; }
+  aside[data-type='note'] { @extend %note; }
+  aside[data-type='tip'] { @extend %note, %note-green; }
+  aside[data-type='warning'] { @extend %note, %note-orange; }
+
+  .tab-title, .code-title {
+    margin-bottom: .25em;
+    color: var(--textColorLight);
+    font-size: .9em;
+  }
+
+  img.inline-icon {
+    height: 1em;
+    vertical-align: middle;
+  }
+}
