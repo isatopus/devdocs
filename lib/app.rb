@@ -64,7 +64,43 @@ class App < Sinatra::Application
     set :docs_origin, File.join('', docs_prefix)
     set :docs_path, File.join(public_folder, docs_prefix)
     set :docs_manifest_path, File.join(docs_path, 'docs.json')
-    set :default_docs, %w(css dom html http javascript)
+    set :default_docs, %w(
+      alloy
+      awscli
+      docker
+      elasticsearch
+      exposed
+      fastapi
+      gitlab_ci
+      gitlab_cli
+      grafana
+      kafka
+      kafka_clients
+      kotlin~2
+      kubectl
+      kubernetes
+      loki
+      matplotlib
+      mimir
+      mongodb
+      nginx
+      numpy~2.5
+      openjdk~25
+      opentofu~1.13
+      pandas~3
+      polars
+      postgresql~19
+      prometheus
+      python~3.15
+      pytorch~2.16
+      quarkus
+      rabbitmq
+      redis
+      requests
+      scikit_learn
+      spring_boot
+      tempo
+    )
     set :news_path, File.join(root, assets_prefix, 'javascripts', 'news.json')
 
     set :csp, false

@@ -1,7 +1,7 @@
 [
   [
     "2026-12-30",
-    "New documentations: <a href=\"/quarkus/\">Quarkus</a>, <a href=\"/exposed/\">Exposed</a>, <a href=\"/kafka/\">Apache Kafka</a>, <a href=\"/kafka_clients/\">Kafka Clients</a>, <a href=\"/prometheus/\">Prometheus</a>, <a href=\"/grafana/\">Grafana</a>, <a href=\"/loki/\">Loki</a>, <a href=\"/tempo/\">Tempo</a>, <a href=\"/mimir/\">Mimir</a>, <a href=\"/alloy/\">Alloy</a>, <a href=\"/gitlab_ci/\">GitLab CI/CD</a>, <a href=\"/gitlab_cli/\">GitLab CLI</a>"
+    "New documentations: <a href=\"/quarkus/\">Quarkus</a>, <a href=\"/exposed/\">Exposed</a>, <a href=\"/kafka/\">Apache Kafka</a>, <a href=\"/kafka_clients/\">Kafka Clients</a>, <a href=\"/prometheus/\">Prometheus</a>, <a href=\"/grafana/\">Grafana</a>, <a href=\"/loki/\">Loki</a>, <a href=\"/tempo/\">Tempo</a>, <a href=\"/mimir/\">Mimir</a>, <a href=\"/alloy/\">Alloy</a>, <a href=\"/gitlab_ci/\">GitLab CI/CD</a>, <a href=\"/gitlab_cli/\">GitLab CLI</a>, <a href=\"/awscli/\">AWS CLI</a>, <a href=\"/mongodb/\">MongoDB</a>, <a href=\"/elasticsearch/\">Elasticsearch</a>"
   ],
   [
     "2026-12-27",
